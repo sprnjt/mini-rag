@@ -25,6 +25,7 @@ venv/
 ENV/
 env/
 .venv/
+DOCUMENTATION.md
 
 # IDE
 .idea/
