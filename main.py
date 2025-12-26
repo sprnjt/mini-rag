@@ -31,7 +31,7 @@ Examples:
     parser.add_argument("--llm-model", type=str, default=None, help="Custom LLM model name")
     parser.add_argument("--chunk-size", type=int, default=500, help="Chunk size in characters")
     parser.add_argument("--use-openrouter", action="store_true", help="Use OpenRouter API for LLM")
-    parser.add_argument("--openrouter-model", type=str, default="google/gemma-3n-e2b-it", help="OpenRouter model name")
+    parser.add_argument("--openrouter-model", type=str, default="qwen/qwen3-4b:free", help="OpenRouter model name")
     parser.add_argument("--openrouter-key", type=str, default=None, help="OpenRouter API key")
     
     return parser.parse_args()

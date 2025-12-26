@@ -21,7 +21,7 @@ class OpenRouterGenerator:
     def __init__(
         self,
         api_key: Optional[str] = None,
-        model: str = "google/gemma-3n-e2b-it",
+        model: str = "qwen/qwen3-4b:free",
         site_url: str = "http://localhost",
         site_name: str = "Mini-RAG"
     ):
@@ -90,13 +90,13 @@ class OpenRouterGenerator:
 
 def create_openrouter_generator(
     api_key: Optional[str] = None,
-    model: str = "google/gemma-3n-e2b-it"
+    model: str = "qwen/qwen3-4b:free"
 ) -> OpenRouterGenerator:
     return OpenRouterGenerator(api_key=api_key, model=model)
 
 
 FREE_MODELS = [
-    "google/gemma-3n-e2b-it",
+    "qwen/qwen3-4b:free",
     "meta-llama/llama-3.2-3b-instruct:free",
     "mistralai/mistral-7b-instruct:free",
     "microsoft/phi-3-mini-128k-instruct:free",
